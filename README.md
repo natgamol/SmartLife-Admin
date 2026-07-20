@@ -5,7 +5,7 @@
 ## เริ่มใช้งาน
 
 ```bash
-git clone https://github.com/faloxsgz5-oss/SmartLife-Admin-UI.git
+git clone https://github.com/faloxsgz5-oss/Adminui.git
 cd SmartLife-Admin-UI
 npm install
 npx expo start
