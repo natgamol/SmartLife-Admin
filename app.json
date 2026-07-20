@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "SmartLife Admin UI",
+    "slug": "smartlife-admin-ui",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.smartlife.adminui"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
